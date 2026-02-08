@@ -1,0 +1,26 @@
+{{ define "main" }}
+<section>
+  <header>
+    <h1>{{ .Title }}</h1>
+    {{ .Content }}
+  </header>
+  {{ $pages := .Pages }}
+  {{ if eq .Section "corpus" }}
+    {{ $pages = site.RegularPages }}
+  {{ end }}
+  {{ $p := .Paginate $pages }}
+  {{ range $p.Pages }}
+  <article class="list-item">
+    <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+    <div class="page-meta">
+      {{ with .Date }}<span>Issued {{ .Format "2006-01-02" }}</span>{{ end }}
+      {{ with .Lastmod }}<span> | Updated {{ .Format "2006-01-02" }}</span>{{ end }}
+    </div>
+    {{ with .Summary }}
+    <p>{{ . }}</p>
+    {{ end }}
+  </article>
+  {{ end }}
+  {{ partial "pagination.html" . }}
+</section>
+{{ end }}

@@ -1,0 +1,20 @@
+{{ define "main" }}
+<section>
+  <header>
+    <h1>{{ .Site.Title }}</h1>
+    {{ .Content }}
+  </header>
+  {{ range .Site.Sections }}
+  <article class="list-item">
+    <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+    {{ with .Summary }}
+    <p>{{ . }}</p>
+    {{ else }}
+    {{ with .Content }}
+    <p>{{ . }}</p>
+    {{ end }}
+    {{ end }}
+  </article>
+  {{ end }}
+</section>
+{{ end }}

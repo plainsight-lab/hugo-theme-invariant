@@ -1,0 +1,46 @@
+baseURL = "http://example.org/"
+languageCode = "en-us"
+title = "Invariant Corpus"
+theme = "../.."
+[pagination]
+  pagerSize = 20
+
+[params]
+  [params.math]
+    enabled = true
+    engine = "katex"
+
+[[menu.main]]
+  name = "Corpus"
+  url = "/corpus/"
+  weight = 1
+
+[[menu.main]]
+  name = "Specifications"
+  url = "/specs/"
+  weight = 2
+
+[[menu.main]]
+  name = "Laws"
+  url = "/laws/"
+  weight = 3
+
+[[menu.main]]
+  name = "Definitions"
+  url = "/definitions/"
+  weight = 4
+
+[markup]
+  [markup.tableOfContents]
+    startLevel = 2
+    endLevel = 4
+    ordered = false
+
+  [markup.goldmark]
+    [markup.goldmark.extensions]
+      definitionList = true
+      footnote = true
+      table = true
+
+  [markup.highlight]
+    noClasses = false

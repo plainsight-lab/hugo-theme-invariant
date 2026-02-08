@@ -1,0 +1,8 @@
+{{ $toc := .TableOfContents }}
+{{ if $toc }}
+  <h2>Contents</h2>
+  {{ $toc }}
+{{ else }}
+  <h2>Contents</h2>
+  <p>No headings in this document.</p>
+{{ end }}

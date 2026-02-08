@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="{{ .Site.Language.Lang | default "en" }}">
+  <head>
+    {{ partial "head.html" . }}
+  </head>
+  <body>
+    {{ partial "header.html" . }}
+    {{ partial "breadcrumbs.html" . }}
+    <main class="page" id="main">
+      <div class="container">
+        <div class="layout">
+          <aside class="toc" aria-label="Table of contents">
+            {{ partial "toc.html" . }}
+          </aside>
+          <div class="main">
+            {{ block "main" . }}{{ end }}
+          </div>
+        </div>
+      </div>
+    </main>
+    {{ partial "footer.html" . }}
+  </body>
+</html>

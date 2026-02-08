@@ -1,0 +1,37 @@
+{{ $enabled := site.Params.math.enabled | default false }}
+{{ if $enabled }}
+  {{ $engine := site.Params.math.engine | default "katex" | lower }}
+  {{ if eq $engine "mathjax" }}
+<link rel="stylesheet" href="{{ "vendor/mathjax/mathjax.css" | relURL }}">
+<script>
+  window.MathJax = {
+    tex: {
+      inlineMath: [['$', '$']],
+      displayMath: [['$$', '$$']]
+    },
+    options: {
+      skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']
+    }
+  };
+</script>
+<script defer src="{{ "vendor/mathjax/tex-chtml.js" | relURL }}"></script>
+  {{ else }}
+<link rel="stylesheet" href="{{ "vendor/katex/katex.min.css" | relURL }}">
+<script defer src="{{ "vendor/katex/katex.min.js" | relURL }}"></script>
+<script defer src="{{ "vendor/katex/contrib/auto-render.min.js" | relURL }}"></script>
+<script>
+  window.addEventListener("load", function () {
+    if (!window.renderMathInElement) {
+      return;
+    }
+    window.renderMathInElement(document.body, {
+      delimiters: [
+        { left: "$$", right: "$$", display: true },
+        { left: "$", right: "$", display: false }
+      ],
+      throwOnError: false
+    });
+  });
+</script>
+  {{ end }}
+{{ end }}

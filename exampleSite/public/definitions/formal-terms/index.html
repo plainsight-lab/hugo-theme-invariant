@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+  <head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+    <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Formal Terms and Structure | Invariant Corpus</title>
+
+<link rel="stylesheet" href="/css/main.min.5248b620e324d8d825f0665cd84446918dde8895f8399ddcd6b8248ac08323c8.css" integrity="sha256-Uki2IOMk2Ngl8GZc2ERGkY3eiJX4OZ3c1rgkisCDI8g=">
+
+
+
+  
+  
+<link rel="stylesheet" href="/vendor/katex/katex.min.css">
+<script defer src="/vendor/katex/katex.min.js"></script>
+<script defer src="/vendor/katex/contrib/auto-render.min.js"></script>
+<script>
+  window.addEventListener("load", function () {
+    if (!window.renderMathInElement) {
+      return;
+    }
+    window.renderMathInElement(document.body, {
+      delimiters: [
+        { left: "$$", right: "$$", display: true },
+        { left: "$", right: "$", display: false }
+      ],
+      throwOnError: false
+    });
+  });
+</script>
+  
+
+
+
+  </head>
+  <body>
+    <header class="site-header">
+  <div class="container">
+    <h1 class="site-title"><a href="/">Invariant Corpus</a></h1>
+    
+    <nav class="site-nav" aria-label="Primary">
+      <ul>
+        
+        <li><a href="/corpus/">Corpus</a></li>
+        
+        <li><a href="/specs/">Specifications</a></li>
+        
+        <li><a href="/laws/">Laws</a></li>
+        
+        <li><a href="/definitions/">Definitions</a></li>
+        
+      </ul>
+    </nav>
+    
+  </div>
+</header>
+
+    
+<nav class="breadcrumbs" aria-label="Breadcrumbs">
+  <div class="container">
+    <ol>
+      <li><a href="/">Home</a></li>
+      
+        
+      
+        
+        <li><a href="/definitions/">Definitions</a></li>
+        
+      
+      <li aria-current="page">Formal Terms and Structure</li>
+    </ol>
+  </div>
+</nav>
+
+
+    <main class="page" id="main">
+      <div class="container">
+        <div class="layout">
+          <aside class="toc" aria-label="Table of contents">
+            
+
+  <h2>Contents</h2>
+  <nav id="TableOfContents">
+  <ul>
+    <li><a href="#overview">Overview</a></li>
+    <li><a href="#section-a-definitions">Section A: Definitions</a>
+      <ul>
+        <li><a href="#a1-term-boundaries">A.1 Term Boundaries</a>
+          <ul>
+            <li><a href="#a11-boundary-conditions">A.1.1 Boundary Conditions</a></li>
+            <li><a href="#a12-example">A.1.2 Example</a></li>
+          </ul>
+        </li>
+      </ul>
+    </li>
+    <li><a href="#section-b-tables">Section B: Tables</a>
+      <ul>
+        <li><a href="#b1-status-table">B.1 Status Table</a></li>
+      </ul>
+    </li>
+    <li><a href="#section-c-formal-block">Section C: Formal Block</a>
+      <ul>
+        <li><a href="#c1-canonical-form">C.1 Canonical Form</a></li>
+        <li><a href="#c2-reference-constraints">C.2 Reference Constraints</a></li>
+      </ul>
+    </li>
+    <li><a href="#footnotes">Footnotes</a></li>
+  </ul>
+</nav>
+
+
+          </aside>
+          <div class="main">
+            
+<article>
+  <header>
+    <h1>Formal Terms and Structure</h1>
+    <div class="page-meta">
+      <span>Issued 2025-10-05</span>
+      <span> | Updated 2026-01-20</span>
+    </div>
+  </header>
+  <h2 id="overview">Overview</h2>
+<p>This document demonstrates structural depth and reference formatting without editorial framing.</p>
+<h2 id="section-a-definitions">Section A: Definitions</h2>
+<h3 id="a1-term-boundaries">A.1 Term Boundaries</h3>
+<p>A term is bounded by its definition and references.<sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup></p>
+<h4 id="a11-boundary-conditions">A.1.1 Boundary Conditions</h4>
+<p>If a term is defined by a function $f(x)$, then its boundary is determined by the domain of $f$.</p>
+<h4 id="a12-example">A.1.2 Example</h4>
+<p>Given $f(x) = x^2$, the boundary is $x \in \mathbb{R}$.</p>
+<h2 id="section-b-tables">Section B: Tables</h2>
+<h3 id="b1-status-table">B.1 Status Table</h3>
+<table>
+  <thead>
+      <tr>
+          <th>Item</th>
+          <th>Definition</th>
+          <th>State</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>T-1</td>
+          <td>Fixed term</td>
+          <td>Stable</td>
+      </tr>
+      <tr>
+          <td>T-2</td>
+          <td>Open term</td>
+          <td>Draft</td>
+      </tr>
+      <tr>
+          <td>T-3</td>
+          <td>Deprecated term</td>
+          <td>Deprecated</td>
+      </tr>
+  </tbody>
+</table>
+<h2 id="section-c-formal-block">Section C: Formal Block</h2>
+<h3 id="c1-canonical-form">C.1 Canonical Form</h3>
+<p>A canonical form can be expressed as:</p>
+<p>$$
+F(x) = \sum_{i=1}^{n} a_i x^i
+$$</p>
+<h3 id="c2-reference-constraints">C.2 Reference Constraints</h3>
+<ol>
+<li>All symbols must be defined.</li>
+<li>All references must be addressable.</li>
+<li>All clauses must be isolated from narrative context.</li>
+</ol>
+<p>Rendering of inline and block math in this document should be verified in both light and dark modes by swapping the root theme tokens.</p>
+<h2 id="footnotes">Footnotes</h2>
+<div class="footnotes" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn:1">
+<p>A term boundary is a structural constraint, not a stylistic choice.&#160;<a href="#fnref:1" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+</ol>
+</div>
+
+</article>
+
+          </div>
+        </div>
+      </div>
+    </main>
+    <footer class="footer">
+  <div class="container">Copyright 2026 Invariant Corpus</div>
+</footer>
+
+  </body>
+</html>

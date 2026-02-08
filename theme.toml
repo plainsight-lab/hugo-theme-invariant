@@ -1,0 +1,9 @@
+name = "hugo-theme-invariant"
+license = "MIT"
+licenselink = ""
+description = "Neutral Hugo theme for canonical specifications, standards, and invariant definitions."
+min_version = "0.115.0"
+
+[author]
+  name = "PlainSight Labs"
+  homepage = ""

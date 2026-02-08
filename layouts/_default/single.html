@@ -1,0 +1,12 @@
+{{ define "main" }}
+<article>
+  <header>
+    <h1>{{ .Title }}</h1>
+    <div class="page-meta">
+      {{ with .Date }}<span>Issued {{ .Format "2006-01-02" }}</span>{{ end }}
+      {{ with .Lastmod }}<span> | Updated {{ .Format "2006-01-02" }}</span>{{ end }}
+    </div>
+  </header>
+  {{ .Content }}
+</article>
+{{ end }}
