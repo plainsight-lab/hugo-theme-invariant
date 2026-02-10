@@ -2,17 +2,17 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Definitions on Invariant Corpus</title>
-    <link>http://localhost:1313/definitions/</link>
+    <link>http://example.org/definitions/</link>
     <description>Recent content in Definitions on Invariant Corpus</description>
     <generator>Hugo</generator>
     <language>en-us</language>
     <lastBuildDate>Tue, 20 Jan 2026 00:00:00 +0000</lastBuildDate>
-    <atom:link href="http://localhost:1313/definitions/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="http://example.org/definitions/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Formal Terms and Structure</title>
-      <link>http://localhost:1313/definitions/formal-terms/</link>
+      <link>http://example.org/definitions/formal-terms/</link>
       <pubDate>Sun, 05 Oct 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/definitions/formal-terms/</guid>
+      <guid>http://example.org/definitions/formal-terms/</guid>
       <description>Deep heading structure, footnotes, tables, and math examples.</description>
     </item>
   </channel>

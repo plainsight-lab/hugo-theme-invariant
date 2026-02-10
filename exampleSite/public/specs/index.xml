@@ -2,17 +2,17 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Specifications on Invariant Corpus</title>
-    <link>http://localhost:1313/specs/</link>
+    <link>http://example.org/specs/</link>
     <description>Recent content in Specifications on Invariant Corpus</description>
     <generator>Hugo</generator>
     <language>en-us</language>
     <lastBuildDate>Thu, 15 Jan 2026 00:00:00 +0000</lastBuildDate>
-    <atom:link href="http://localhost:1313/specs/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="http://example.org/specs/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Specification: Canonical Document Format</title>
-      <link>http://localhost:1313/specs/canonical-specification/</link>
+      <link>http://example.org/specs/canonical-specification/</link>
       <pubDate>Mon, 10 Nov 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/specs/canonical-specification/</guid>
+      <guid>http://example.org/specs/canonical-specification/</guid>
       <description>Defines a neutral structure for canonical documents with explicit sections and references.</description>
     </item>
   </channel>
